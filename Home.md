@@ -1,8 +1,11 @@
 Welcome to the AlamoHunt2 wiki!
 
-- 90% complete
+99% Complete
+- Needs a bit more testing
 
-- Todo items:
-- Dont update list too much (save data between activities)
+
+Version 2 Todo
 
 - v2 Progress indicator for search autocomplete dropdown
+- Set location to the user's location
+- Add JUnit testing
